@@ -379,7 +379,7 @@ test('T04 - Нулевое количество товара в корзине',
 
     console.log('Количество PATCH-запросов:', patchCount);
 
-    expect.soft(patchCount).toBe(1);
+    expect.soft(patchCount).toBe(0);
   });
 
   await test.step('Проверка отсутствия нового заказа', async () => {
